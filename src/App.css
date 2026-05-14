@@ -1,0 +1,83 @@
+/* Фон */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #e0f2fe, #fce7f3);
+}
+
+/* Борборго чыгаруу */
+.quiz-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+}
+
+/* Карточка */
+.quiz-box {
+  width: 100%;
+  max-width: 520px;
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+/* Hover эффект карточка */
+.quiz-box:hover {
+  transform: translateY(-3px);
+}
+
+/* Суроо */
+.question {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+/* Кнопкалар */
+.option-btn {
+  width: 100%;
+  padding: 14px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 14px;
+  background: #f3f4f6;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.25s;
+  font-weight: 500;
+}
+
+/* Hover */
+.option-btn:hover {
+  background: #3b82f6;
+  color: white;
+  transform: scale(1.03);
+  box-shadow: 0 6px 15px rgba(59,130,246,0.4);
+}
+
+/* Click */
+.option-btn:active {
+  transform: scale(0.97);
+}
+
+/* 📱 телефон адаптация */
+@media (max-width: 600px) {
+  .quiz-box {
+    padding: 18px;
+    border-radius: 15px;
+  }
+
+  .question {
+    font-size: 17px;
+  }
+
+  .option-btn {
+    font-size: 14px;
+    padding: 12px;
+  }
+}
